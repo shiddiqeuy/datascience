@@ -1,77 +1,101 @@
-# Data Science Project
+# 🧰 AI Productivity Toolkit
 
-## Daftar Aplikasi
+<div align="center">
 
-| Aplikasi | Version | Folder |
-|----------|---------|--------|
-| Mass Excel to CSV Converter | 1.0.0 | `MassExceltoCsvConverterApp/` |
+### **Stop Repetitive Work. Start Building Knowledge.**
 
----
+*A collection of practical tools that automate repetitive tasks and accelerate AI-powered analysis.*
 
-Menurut saya, justru ini cerita yang jauh lebih kuat daripada sekadar "saya bikin converter XLS ke CSV". Yang kamu bangun sebenarnya adalah sebuah **Personal AI Operating System**.
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-Excel-107C41?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-Data-150458?style=for-the-badge&logo=pandas)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-Converter XLS → CSV itu bukan tujuan akhir, tapi **fondasi pertama** dari workflow AI yang ingin kamu miliki.
-
----
-
-# Ide Besar
-
-## Saya Tidak Ingin Bergantung pada Tools Online.
-
-**Saya ingin membangun AI Toolkit saya sendiri.**
-
-Semua tool dibuat berdasarkan kebutuhan workflow harian, bukan mengikuti tren.
+</div>
 
 ---
 
-## Kenapa saya membuat Mass Excel to CSV Converter?
+# 👋 Hi, I'm Muhammad Shiddiq Azis
 
-Karena saya sering menemukan kendala sederhana yang menghambat proses analisis.
+I'm a **Growth Consultant, Data Analyst, and AI Automation Enthusiast** who works with operational data from marketplaces, advertising platforms, and business systems every day.
 
-NotebookLM sangat bagus untuk memahami konteks dokumen.
+This repository documents my journey of building a **Personal AI Productivity Toolkit**—a collection of lightweight applications that eliminate repetitive work and make AI workflows more efficient.
 
-Tetapi...
+The goal isn't to build flashy AI applications.
 
-❌ NotebookLM belum dapat membaca file Excel (.xls/.xlsx).
-
-Akhirnya setiap hari saya harus:
-
-* buka Excel
-* Save As CSV
-* ulangi satu-persatu
-* upload lagi
-
-Kalau ada 50 file?
-
-Kalau ada 300 file?
-
-Kalau ada 1.000 file?
-
-Pekerjaan yang seharusnya 5 detik berubah menjadi pekerjaan administratif.
-
-Maka saya memilih membuat aplikasinya sendiri.
+The goal is to remove the small bottlenecks that steal time every single day.
 
 ---
 
-# Workflow yang ingin saya bangun
+# 🚨 The Problem
+
+Every day I download operational reports from platforms like:
+
+- 📦 Shopee Seller Center
+- 📈 Meta Ads
+- 📊 Marketplace Reports
+- 💰 Sales Reports
+- 📋 Inventory Reports
+- 📁 Financial Reports
+
+Almost all of them come as **Microsoft Excel (.xlsx)** files.
+
+Meanwhile, my AI workflow relies on tools that work much better with text-based formats.
+
+One of the biggest pain points is that **NotebookLM cannot directly process Excel files**.
+
+That means I have to:
+
+- Open every Excel file
+- Save it as CSV
+- Repeat for dozens of files
+- Upload everything manually
+
+When managing hundreds of reports, this simple task becomes surprisingly time-consuming.
+
+Instead of doing the same thing every day, I decided to automate it.
+
+---
+
+# 🚀 The First Project
+
+## Mass Excel → CSV Converter
+
+The first application in this toolkit focuses on one job only:
+
+> **Convert hundreds of Excel files into CSV files automatically.**
+
+No unnecessary features.
+
+Just a fast, reliable utility that prepares data for AI analysis.
+
+Because good automation starts by solving one real problem well.
+
+---
+
+# 🔄 My AI Workflow
 
 ```text
-Data Mentah
+Shopee Seller Center
+        │
+Download Reports (.xlsx)
         │
         ▼
-Mass XLS → CSV Converter
+Mass Excel → CSV Converter
+        │
+Batch Convert
         │
         ▼
 NotebookLM
-(Mencari pattern, insight, konteks)
+Pattern Discovery
         │
         ▼
 Claude
-(Reasoning & Logic)
+Reasoning & Deep Analysis
         │
         ▼
-Obsidian Vault
-(Knowledge Base permanen)
+Obsidian
+Knowledge Management
         │
         ▼
 Reusable Knowledge
@@ -79,169 +103,120 @@ Reusable Knowledge
 
 ---
 
-# Filosofi Project
+# 💡 Why CSV?
 
-Saya tidak ingin AI menggantikan cara berpikir.
+Most AI platforms work significantly better with structured text files.
 
-Saya ingin AI mempercepat proses berpikir.
+CSV offers:
 
-Karena itu saya mulai membangun aplikasi kecil yang menghilangkan pekerjaan repetitif.
+- Faster parsing
+- Better compatibility
+- Smaller file size
+- Easier preprocessing
+- Simpler data pipelines
 
-Sedikit demi sedikit.
-
-Sampai akhirnya seluruh workflow saya dapat berjalan otomatis.
-
----
-
-# Vision
-
-Hari ini saya membuat
-
-✓ XLS → CSV Converter
-
-Besok mungkin
-
-✓ PDF Cleaner
-
-✓ CSV Merger
-
-✓ Folder Organizer
-
-✓ AI Dataset Builder
-
-✓ Document Parser
-
-✓ Knowledge Extractor
-
-✓ Prompt Generator
-
-✓ Markdown Generator
-
-✓ Obsidian Publisher
-
-Semuanya dibuat sesuai kebutuhan sendiri.
+This converter becomes the first step before any AI analysis begins.
 
 ---
 
-# Roadmap
+# 🛠 Toolkit Roadmap
 
-## Personal Productivity Toolkit
-
-### Data Processing
-
-✅ Mass XLS to CSV
-
-⬜ CSV Merger
-
-⬜ CSV Cleaner
-
-⬜ Excel Splitter
-
-⬜ Duplicate Remover
+| Status | Project | Description |
+|---------|----------|-------------|
+| ✅ | Mass Excel → CSV Converter | Batch convert Excel reports into CSV |
+| ⬜ | Marketplace Data Cleaner | Clean inconsistent marketplace exports |
+| ⬜ | CSV Merger | Merge multiple CSV files intelligently |
+| ⬜ | Dataset Builder | Prepare datasets for NotebookLM |
+| ⬜ | AI Prompt Generator | Generate optimized prompts automatically |
+| ⬜ | Knowledge Extractor | Extract insights from AI outputs |
+| ⬜ | Obsidian Publisher | Send structured notes directly into Obsidian Vault |
 
 ---
 
-### AI Preparation
+# 🎯 Philosophy
 
-⬜ Markdown Generator
+Technology should reduce repetitive work—not create more of it.
 
-⬜ PDF Cleaner
+I believe AI delivers the most value **after operational friction has been removed.**
 
-⬜ OCR Processor
+Instead of spending time converting files manually, I'd rather spend my time:
 
-⬜ Dataset Builder
+- 📈 Discovering sales patterns
+- 🧠 Finding customer insights
+- 🚀 Building growth strategies
+- 📚 Creating reusable knowledge
 
-⬜ Prompt Formatter
+Every tool in this repository exists for one reason:
 
----
-
-### Knowledge Management
-
-⬜ Obsidian Publisher
-
-⬜ Auto Link Notes
-
-⬜ Vault Backup
-
-⬜ Tag Generator
+> **Less clicking. More thinking.**
 
 ---
 
-### AI Automation
+# ⚙️ Tech Stack
 
-⬜ NotebookLM Helper
-
-⬜ Claude Prompt Builder
-
-⬜ DeepSeek Workflow
-
-⬜ Ollama Local Agent
+- Python
+- Pandas
+- OpenPyXL
+- CSV
+- File System Automation
 
 ---
 
-# Headline Poster
+# 📌 Long-Term Vision
 
-## Membangun AI Toolkit Sendiri
+This is not just a repository.
 
-Bukan bergantung pada tools online,
-tetapi membangun workflow yang sesuai kebutuhan.
+It is the beginning of a personal ecosystem of productivity tools designed to support modern AI workflows.
 
----
+The vision is simple:
 
-atau
-
-## Dari Masalah Kecil,
-
-Lahir Productivity Toolkit.
-
-Mass XLS → CSV hanyalah langkah pertama menuju AI Workflow yang sepenuhnya saya bangun sendiri.
-
----
-
-# Copywriting
-
-> Saya percaya produktivitas bukan berasal dari memiliki banyak aplikasi, tetapi dari membangun workflow yang tepat.
-
-Project pertama yang saya buat adalah **Mass Excel to CSV Converter**.
-
-Bukan karena convert file itu sulit.
-
-Tetapi karena saya ingin menghilangkan pekerjaan berulang sebelum data masuk ke AI.
-
-Workflow yang saya bangun sederhana:
-
-**Excel → CSV → NotebookLM → Claude → Obsidian**
-
-Setiap aplikasi yang saya buat memiliki satu tujuan: mengurangi pekerjaan manual, menjaga alur berpikir tetap fokus, dan membangun knowledge yang bisa digunakan kembali.
-
-Ini bukan sekadar proyek coding. Ini adalah langkah awal membangun **Personal AI Operating System** yang sepenuhnya saya kendalikan.
-
----
-
-### Arsitektur
-
-| Komponen | Teknologi |
-|----------|-----------|
-| Backend  | Python Flask |
-| Frontend | HTML + Pico CSS |
-| Library  | pandas (baca Excel), openpyxl & xlrd (engine Excel), zipfile (kompresi) |
-| Template | Jinja2 (bawaan Flask) |
-
-### Cara run di environment
-
-```powershell
-# 1. Aktifkan virtual environment
-.\.venv\Scripts\Activate.ps1
-
-# 2. Install dependencies (cukup sekali)
-pip install -r requirements.txt
-
-# 3. Jalankan aplikasi
-python MassExceltoCsvConverterApp/run.py
+```text
+Raw Data
+    │
+Automation
+    │
+AI Analysis
+    │
+Knowledge
+    │
+Better Decisions
 ```
 
-Open `http://127.0.0.1:5000` di browser, pilih file Excel, lalu klik **Convert to CSV**.
+One small application at a time.
 
-### Kontak
+---
 
-Muhammad Shiddiq Azis — muhammadshiddiqazis@telkomuniversity.ac.id
+# 🤝 Contributing
+
+Suggestions, feature requests, bug reports, and pull requests are always welcome.
+
+If you have ideas that can improve AI productivity workflows, feel free to contribute.
+
+---
+
+# 📬 Contact
+
+**Muhammad Shiddiq Azis**
+
+📧 **Email**  
+muhammadshiddiqazis@telkomuniversity.ac.id
+
+💼 Areas of Interest
+
+- AI Productivity
+- Business Intelligence
+- Data Analytics
+- Marketplace Automation
+- Growth Strategy
+- Knowledge Management
+- Python Automation
+
+---
+
+<div align="center">
+
+### ⭐ If this project helps you, consider giving it a Star.
+
+**Building practical tools for people who work with data every day.**
+
+</div>
