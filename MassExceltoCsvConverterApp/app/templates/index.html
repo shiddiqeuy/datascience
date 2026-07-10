@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XLS to CSV Converter</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+</head>
+<body>
+    <main class="container">
+        <h1>XLS to CSV Converter</h1>
+        <p>Upload one or more Excel files to convert them to CSV format. All CSVs will be bundled into a ZIP file.</p>
+
+        {% if error %}
+        <article style="background: var(--pico-color-red-50); color: var(--pico-color-red-700); padding: 1rem;">
+            {{ error }}
+        </article>
+        {% endif %}
+
+        <form action="/convert" method="post" enctype="multipart/form-data">
+            <label for="files">Select Excel files (.xls, .xlsx)</label>
+            <input type="file" name="files" id="files" accept=".xls,.xlsx" multiple required>
+
+            <button type="submit">Convert to CSV</button>
+        </form>
+    </main>
+</body>
+</html>
