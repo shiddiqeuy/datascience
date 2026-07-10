@@ -1,5 +1,13 @@
 # Data Science Project
 
+## Daftar Aplikasi
+
+| Aplikasi | Version | Folder |
+|----------|---------|--------|
+| Mass Excel to CSV Converter | 1.0.0 | `MassExceltoCsvConverterApp/` |
+
+---
+
 ## XLS to CSV Converter
 
 A simple web tool to upload multiple Excel files (`.xls` / `.xlsx`) and convert them all to CSV format in one go. The converted files are bundled into a single ZIP archive for easy download.
